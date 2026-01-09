@@ -1,2 +1,2 @@
 # Web_Development_Learning
-All the project created while learning Web Development
+All the project created while learning Web Development.
